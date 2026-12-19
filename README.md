@@ -25,3 +25,9 @@ Track every contract obligation, milestone, renewal and penalty clause with AI e
 
 ---
 © 2026 Zion Tech Group · [Book a Discovery Call](https://ziontechgroup.com/discovery/)
+
+## Fictional browser checklist
+
+The original demo shows five fixed administrative obligations, now in EN, PT-BR, ES, FR and DE. It starts with the sample visible, and the review button repeats that same local demonstration. It accepts no uploads or inputs and sends no alerts or data. The sample is not legal advice or evidence of contract extraction.
+
+Regenerate with `node scripts/build.mjs`. Check consistency with `node scripts/build.mjs --check`; the hosted browser workflow checks all languages at 390 and 1366 px.
