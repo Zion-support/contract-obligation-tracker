@@ -1,0 +1,217 @@
+{
+  "en": {
+    "language": "English",
+    "directory": "en",
+    "route": "",
+    "copy": [
+      "Contract Obligation Tracker",
+      "An illustrative checklist for an administrative handoff. Use the five fictional items to distinguish an upcoming task from an overdue one. This does not read contracts, send alerts or provide legal advice.",
+      "Fictional obligations",
+      "This fixed sample starts open. Review it to repeat the same local example; no information is entered or sent.",
+      "Review the sample obligations",
+      "Five fictional obligations displayed.",
+      "Obligation",
+      "Due",
+      "Status",
+      [
+        "Quarterly SLA report",
+        "Service agreement renewal",
+        "Security audit evidence",
+        "Price adjustment notice",
+        "Data deletion certificate"
+      ],
+      [
+        "In 6 days",
+        "In 41 days",
+        "Overdue by 3 days",
+        "In 18 days",
+        "In 9 days"
+      ],
+      [
+        "In progress",
+        "On track",
+        "Escalated"
+      ],
+      "Languages",
+      "Back to the app directory",
+      "Free online Discovery (Portuguese)",
+      "Related resources",
+      "App Showcase",
+      "App Network Hub",
+      "Full App Showcase",
+      "Master directory"
+    ]
+  },
+  "pt-BR": {
+    "language": "Português (Brasil)",
+    "directory": "pt",
+    "route": "pt-br",
+    "copy": [
+      "Controle de obrigações contratuais",
+      "Checklist ilustrativo para a passagem de responsabilidades administrativas. Use cinco itens fictícios para distinguir uma tarefa próxima do prazo de uma já vencida. A página não lê contratos, envia alertas nem oferece aconselhamento jurídico.",
+      "Obrigações fictícias",
+      "O exemplo fixo já está aberto. Revise-o para repetir a mesma demonstração local. Nenhum dado é inserido ou enviado.",
+      "Revisar as obrigações do exemplo",
+      "Cinco obrigações fictícias exibidas.",
+      "Obrigação",
+      "Prazo",
+      "Situação",
+      [
+        "Relatório trimestral de SLA",
+        "Renovação do contrato de serviços",
+        "Evidências de auditoria de segurança",
+        "Aviso de reajuste de preço",
+        "Certificado de exclusão de dados"
+      ],
+      [
+        "Em 6 dias",
+        "Em 41 dias",
+        "Vencida há 3 dias",
+        "Em 18 dias",
+        "Em 9 dias"
+      ],
+      [
+        "Em andamento",
+        "Dentro do prazo",
+        "Escalonada"
+      ],
+      "Idiomas",
+      "Voltar ao diretório de apps",
+      "Discovery online gratuito",
+      "Recursos relacionados",
+      "Mostruário de apps",
+      "Rede de Apps",
+      "Mostruário de apps completo",
+      "Diretório principal"
+    ]
+  },
+  "es": {
+    "language": "Español",
+    "directory": "es",
+    "route": "es",
+    "copy": [
+      "Seguimiento de obligaciones contractuales",
+      "Lista ilustrativa para un traspaso administrativo. Usa cinco elementos ficticios para distinguir una tarea próxima de otra vencida. La página no lee contratos, envía alertas ni ofrece asesoría jurídica.",
+      "Obligaciones ficticias",
+      "La muestra fija ya está abierta. Revísala para repetir el mismo ejemplo local. No se introducen ni se envían datos.",
+      "Revisar las obligaciones de ejemplo",
+      "Se muestran cinco obligaciones ficticias.",
+      "Obligación",
+      "Vencimiento",
+      "Estado",
+      [
+        "Informe trimestral de SLA",
+        "Renovación del contrato de servicios",
+        "Evidencias de auditoría de seguridad",
+        "Aviso de ajuste de precio",
+        "Certificado de eliminación de datos"
+      ],
+      [
+        "En 6 días",
+        "En 41 días",
+        "Vencida hace 3 días",
+        "En 18 días",
+        "En 9 días"
+      ],
+      [
+        "En curso",
+        "En plazo",
+        "Escalada"
+      ],
+      "Idiomas",
+      "Volver al directorio de apps",
+      "Discovery online gratuito (en portugués)",
+      "Recursos relacionados",
+      "Muestra de apps",
+      "Red de apps",
+      "Muestra de apps completa",
+      "Directorio principal"
+    ]
+  },
+  "fr": {
+    "language": "Français",
+    "directory": "fr",
+    "route": "fr",
+    "copy": [
+      "Suivi des obligations contractuelles",
+      "Liste de contrôle illustrative pour un transfert administratif. Cinq éléments fictifs permettent de distinguer une tâche à venir d’une tâche en retard. Cette page ne lit aucun contrat, n’envoie aucune alerte et ne fournit aucun conseil juridique.",
+      "Obligations fictives",
+      "L’exemple fixe est déjà ouvert. Relancez-le pour revoir la même démonstration locale. Aucune donnée n’est saisie ni transmise.",
+      "Vérifier les obligations de l’exemple",
+      "Cinq obligations fictives sont affichées.",
+      "Obligation",
+      "Échéance",
+      "État",
+      [
+        "Rapport SLA trimestriel",
+        "Renouvellement du contrat de service",
+        "Justificatifs d’audit de sécurité",
+        "Avis d’ajustement de prix",
+        "Attestation d’effacement des données"
+      ],
+      [
+        "Dans 6 jours",
+        "Dans 41 jours",
+        "En retard de 3 jours",
+        "Dans 18 jours",
+        "Dans 9 jours"
+      ],
+      [
+        "En cours",
+        "Dans les délais",
+        "Remontée"
+      ],
+      "Langues",
+      "Revenir à l’annuaire d’applications",
+      "Discovery gratuit en ligne (en portugais)",
+      "Ressources associées",
+      "Vitrine d’applications",
+      "Réseau d’applications",
+      "Vitrine complète",
+      "Annuaire principal"
+    ]
+  },
+  "de": {
+    "language": "Deutsch",
+    "directory": "de",
+    "route": "de",
+    "copy": [
+      "Checkliste für Vertragspflichten",
+      "Beispielhafte Checkliste für die administrative Übergabe. An fünf fiktiven Punkten sehen Sie, welche Aufgabe bald fällig und welche bereits überfällig ist. Diese Seite liest keine Verträge, verschickt keine Warnungen und bietet keine Rechtsberatung.",
+      "Fiktive Verpflichtungen",
+      "Die feste Beispieltabelle ist bereits geöffnet. Wiederholen Sie bei Bedarf dieselbe lokale Prüfung. Es werden keine Daten eingegeben oder übertragen.",
+      "Beispielpflichten prüfen",
+      "Fünf fiktive Pflichten werden angezeigt.",
+      "Verpflichtung",
+      "Fällig",
+      "Status",
+      [
+        "Vierteljährlicher SLA-Bericht",
+        "Verlängerung des Dienstleistungsvertrags",
+        "Nachweise für das Sicherheitsaudit",
+        "Mitteilung zur Preisanpassung",
+        "Bescheinigung der Datenlöschung"
+      ],
+      [
+        "In 6 Tagen",
+        "In 41 Tagen",
+        "Seit 3 Tagen überfällig",
+        "In 18 Tagen",
+        "In 9 Tagen"
+      ],
+      [
+        "In Bearbeitung",
+        "Im Zeitplan",
+        "Eskaliert"
+      ],
+      "Sprachen",
+      "Zurück zum App-Verzeichnis",
+      "Kostenloses Online-Discovery (auf Portugiesisch)",
+      "Verwandte Ressourcen",
+      "App-Übersicht",
+      "App-Netzwerk",
+      "Vollständige App-Übersicht",
+      "Hauptverzeichnis"
+    ]
+  }
+}

@@ -1,20 +1,33 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contract Obligation Tracker — Zion Tech Group</title><meta name="description" content="Track every contract obligation, milestone, renewal and penalty clause with AI extraction and alerts.">
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a}header{background:linear-gradient(135deg,#0b1b3a,#14306b);color:#fff;padding:36px 20px;text-align:center}header h1{margin:0 0 8px}header p{color:#cbd5e1}nav a{color:#93c5fd;margin:0 8px;text-decoration:none;font-size:.85rem;font-weight:600}main{max-width:880px;margin:0 auto;padding:28px 20px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:18px;margin-bottom:16px}button{background:#22c55e;border:0;color:#052e16;padding:10px 20px;border-radius:8px;font-weight:700;cursor:pointer;margin:8px 0}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:.9rem}th{background:#f1f5f9}footer{text-align:center;color:#64748b;font-size:.8rem;padding:20px}footer a{color:#2563eb}.badge{display:inline-block;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:600}</style></head><body>
-<header><h1>Contract Obligation Tracker</h1><p>Never miss an obligation, renewal or penalty clause again.</p>
-<nav><a href="https://ziontechgroup.com">Zion Tech Group</a><a href="https://zion-support.github.io/apps/">App Showcase</a><a href="https://github.com/Zion-support/zion-app-network">App Network Hub</a><a href="https://github.com/Zion-support/contract-obligation-tracker">GitHub</a></nav></header>
-<main>
-<div class="card"><span class="badge">Legal</span><h2>Interactive demo</h2>
-<p>Sample data below — click the button to run the analysis.</p>
-<button onclick="run()">Scan obligations</button><div id="out"></div></div>
-<div class="card"><h2>About</h2><p>Track every contract obligation, milestone, renewal and penalty clause with AI extraction and alerts.</p><ul><li>AI extraction of obligations and dates from contracts</li><li>Milestone and renewal countdown alerts</li><li>Penalty clause exposure dashboard</li></ul>
-<p>Need this customized or integrated? <a href="https://ziontechgroup.com/discovery/">Book a free Discovery Call</a>.</p></div>
-<div class="card"><h2>Related apps in the network</h2><ul><li><a href="https://zion-support.github.io/contract-renewal-radar/">Contract Renewal Radar</a></li><li><a href="https://zion-support.github.io/contract-clause-reviewer/">Contract Clause Reviewer</a></li><li><a href="https://zion-support.github.io/proposal-builder-ai/">Proposal Builder AI</a></li><li><a href="https://zion-support.github.io/apps/">Full App Showcase →</a></li></ul></div>
-</main>
-<footer>Part of the <a href="https://zion-support.github.io/apps/">Zion AI App Network</a> · <a href="https://ziontechgroup.com">ziontechgroup.com</a> · <a href="https://github.com/Zion-support/zion-app-network">Master directory</a></footer>
-<script>
-const data=[["Quarterly SLA report — Apex","in 6 days","🟡 In progress"],["MSA renewal — Zoom Holding","in 41 days","🟢 On track"],["Security audit evidence — Globex","OVERDUE 3 days","🔴 Escalated"],["Price adjustment notice — Initech","in 18 days","🟢 On track"],["Data deletion cert — Umbrella","in 9 days","🟡 In progress"]];
-function run(){let h='<table><tr><th>Obligation</th><th>Due</th><th>Status</th></tr>';for(const r of data){h+='<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>';}document.getElementById('out').innerHTML=h+'</table>';}
-run();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contract Obligation Tracker | Zion Tech Group</title>
+<meta name="description" content="An illustrative checklist for an administrative handoff. Use the five fictional items to distinguish an upcoming task from an overdue one. This does not read contracts, send alerts or provide legal advice.">
+<link rel="canonical" href="https://ziontechgroup.com/contract-obligation-tracker/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/contract-obligation-tracker/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/contract-obligation-tracker/index-pt-br.html">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/contract-obligation-tracker/index-es.html">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/contract-obligation-tracker/index-fr.html">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/contract-obligation-tracker/index-de.html">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/contract-obligation-tracker/">
+<style>body{margin:auto;max-width:880px;padding:20px;font:16px/1.6 system-ui,sans-serif;color:#102040;overflow-wrap:anywhere}a{color:#154891}a:focus-visible,button:focus-visible{outline:3px solid #154891;outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0}nav [aria-current]{font-weight:700}section{margin:24px 0}.sample{background:#f4f7fc;border:1px solid #7e90af;border-radius:12px;padding:14px}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:left;padding:.5rem;border-bottom:1px solid #afbad0}th:first-child{width:44%}button{border:1px solid #114886;border-radius:6px;color:#fff;background:#17538f;padding:.55rem 1rem;font:inherit}footer{border-top:1px solid #afbad0;padding-top:12px}</style>
+<script src="./assets/sample.js" defer></script>
+</head>
+<body>
+<header><a href="https://ziontechgroup.com">Zion Tech Group</a><h1>Contract Obligation Tracker</h1><p>An illustrative checklist for an administrative handoff. Use the five fictional items to distinguish an upcoming task from an overdue one. This does not read contracts, send alerts or provide legal advice.</p>
+<nav aria-label="Languages"><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="./index-pt-br.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="./index-es.html" hreflang="es" lang="es">Español</a><a href="./index-fr.html" hreflang="fr" lang="fr">Français</a><a href="./index-de.html" hreflang="de" lang="de">Deutsch</a></nav>
+<p><a href="https://zion-support.github.io/apps/">App Showcase</a> · <a href="https://github.com/Zion-support/zion-app-network">App Network Hub</a> · <a href="https://github.com/Zion-support/contract-obligation-tracker">GitHub</a></p></header>
+<main><section class="sample" aria-labelledby="obligation-example">
+<h2 id="obligation-example" tabindex="-1">Fictional obligations</h2>
+<p>This fixed sample starts open. Review it to repeat the same local example; no information is entered or sent.</p>
+<button id="review-sample" type="button" hidden data-success="Five fictional obligations displayed.">Review the sample obligations</button>
+<p id="sample-status" role="status" aria-live="polite"></p>
+<table aria-labelledby="obligation-example"><thead><tr><th scope="col">Obligation</th><th scope="col">Due</th><th scope="col">Status</th></tr></thead><tbody><tr data-days="6" data-state="working"><td>Quarterly SLA report</td><td>In 6 days</td><td>In progress</td></tr><tr data-days="41" data-state="on-track"><td>Service agreement renewal</td><td>In 41 days</td><td>On track</td></tr><tr data-days="-3" data-state="escalated"><td>Security audit evidence</td><td>Overdue by 3 days</td><td>Escalated</td></tr><tr data-days="18" data-state="on-track"><td>Price adjustment notice</td><td>In 18 days</td><td>On track</td></tr><tr data-days="9" data-state="working"><td>Data deletion certificate</td><td>In 9 days</td><td>In progress</td></tr></tbody></table>
+</section>
+<p><a id="directory-return" href="https://ziontechgroup.com/zion-app-network/directory-en.html" hreflang="en">Back to the app directory</a></p>
+<section><h2>Related resources</h2><ul><li><a href="https://zion-support.github.io/contract-renewal-radar/" lang="en">Contract Renewal Radar</a></li><li><a href="https://zion-support.github.io/contract-clause-reviewer/" lang="en">Contract Clause Reviewer</a></li><li><a href="https://zion-support.github.io/proposal-builder-ai/" lang="en">Proposal Builder AI</a></li><li><a href="https://zion-support.github.io/apps/">Full App Showcase</a></li></ul><p><a id="discovery" href="https://ziontechgroup.com/discovery/" hreflang="pt-BR">Free online Discovery (Portuguese)</a></p></section></main>
+<footer><a href="https://ziontechgroup.com">Zion Tech Group</a> · <a href="https://github.com/Zion-support/zion-app-network">Master directory</a></footer>
+</body>
+</html>
