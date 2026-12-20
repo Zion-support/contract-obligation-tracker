@@ -39,7 +39,7 @@
       "App Showcase",
       "App Network Hub",
       "Full App Showcase",
-      "Master directory"
+      "App Network repository on GitHub"
     ]
   },
   "pt-BR": {
@@ -82,7 +82,7 @@
       "Mostruário de apps",
       "Rede de Apps",
       "Mostruário de apps completo",
-      "Diretório principal"
+      "Repositório da rede de apps no GitHub"
     ]
   },
   "es": {
@@ -125,7 +125,7 @@
       "Muestra de apps",
       "Red de apps",
       "Muestra de apps completa",
-      "Directorio principal"
+      "Repositorio de la red de apps en GitHub"
     ]
   },
   "fr": {
@@ -168,7 +168,7 @@
       "Vitrine d’applications",
       "Réseau d’applications",
       "Vitrine complète",
-      "Annuaire principal"
+      "Dépôt du réseau d’applications sur GitHub"
     ]
   },
   "de": {
@@ -211,7 +211,7 @@
       "App-Übersicht",
       "App-Netzwerk",
       "Vollständige App-Übersicht",
-      "Hauptverzeichnis"
+      "Repository des App-Netzwerks auf GitHub"
     ]
   }
 }

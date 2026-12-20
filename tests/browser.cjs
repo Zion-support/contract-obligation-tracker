@@ -48,8 +48,19 @@ async function test() {
     assert.equal(await page.locator('nav [hreflang="'+k+'"]').evaluate(a=>a.href),url(v));
     assert.equal(await page.locator('link[rel=alternate][hreflang="'+k+'"]').getAttribute('href'),url(v));
    }
+   // Follow the native keyboard route from the same example entry; no external navigation is needed.
+   await page.goto('about:blank');
+   assert.equal((await page.goto(url(l)+'#obligation-example')).status(),200);
+   await page.waitForFunction(()=>document.activeElement?.id==='obligation-example',undefined,{timeout:5000});
+   for(let i=0;i<9;i++)await page.keyboard.press('Tab');
+   const repository='https://github.com/Zion-support/zion-app-network';
+   const footer=page.locator('footer').getByRole('link',{name:l.copy[19],exact:true});
+   assert.equal(await footer.getAttribute('href'),repository);
+   assert.equal(await page.locator('footer a:focus').getAttribute('href'),repository);
+   assert.match(await footer.innerText(),/GitHub/);
+   assert.equal(await page.locator('#directory-return').getAttribute('href'),directory);
    assert.deepEqual(unexpected,[]);
-   console.log(lang+' '+width+'px: five fixed outcomes, Space, focus, labels and same-language return OK');
+   console.log(lang+' '+width+'px: five fixed outcomes, Space, focus, localized repository label, keyboard focus and same-language return OK');
    await page.close();
   }
  }finally{await browser.close();}
