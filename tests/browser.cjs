@@ -20,12 +20,14 @@ async function test() {
   for(const width of [390,1366])for(const [lang,l] of Object.entries(data)) {
    const page=await browser.newPage({viewport:{width,height:768}});
    const directory='https://ziontechgroup.com/zion-app-network/directory-'+l.directory+'.html';
+   const evidence='https://ziontechgroup.com/zion-app-network/field-documentation-readiness'+(l.route?'-'+l.route:'')+'.html';
    const networkHome=networkPages[lang];
    const unexpected=[];
    await page.route('**/*',r=>{
     const u=r.request().url();
     if(fixtures[u])return r.fulfill({contentType:'text/html; charset=utf-8',body:fixtures[u]});
     if(u===base+'assets/sample.js')return r.fulfill({contentType:'application/javascript',body:runtime});
+    if(u===evidence)return r.fulfill({contentType:'text/html; charset=utf-8',body:'<!doctype html><html lang="'+lang+'"><main><h2 id="pedido-titulo" tabindex="-1">Evidence request fixture</h2></main></html>'});
     if(u===directory)return r.fulfill({contentType:'text/html; charset=utf-8',body:'<!doctype html><html lang="'+lang+'"><h1>Directory fixture</h1>'});
     if(u===networkHome)return r.fulfill({contentType:'text/html; charset=utf-8',body:'<!doctype html><html lang="'+lang+'"><h1>Network home fixture</h1></html>'});
     unexpected.push(u);
@@ -61,7 +63,7 @@ async function test() {
    await page.goto('about:blank');
    assert.equal((await page.goto(url(l)+'#obligation-example')).status(),200);
    await page.waitForFunction(()=>document.activeElement?.id==='obligation-example',undefined,{timeout:5000});
-   for(let i=0;i<9;i++)await page.keyboard.press('Tab');
+   for(let i=0;i<10;i++)await page.keyboard.press('Tab');
    const repository='https://github.com/Zion-support/zion-app-network';
    const footer=page.locator('footer').getByRole('link',{name:l.copy[19],exact:true});
    assert.equal(await footer.getAttribute('href'),repository);
@@ -77,6 +79,20 @@ async function test() {
    assert.equal(await page.locator('a:focus').getAttribute('href'),networkHome);
    await Promise.all([page.waitForURL(networkHome),page.keyboard.press('Enter')]);
    assert.equal(await page.locator('html').getAttribute('lang'),lang);
+   await page.goto(url(l)+'#obligation-example');
+   await page.waitForFunction(()=>document.activeElement?.id==='obligation-example',undefined,{timeout:5000});
+   for(const id of ['review-sample','directory-return','evidence-request-link']){
+    await page.keyboard.press('Tab');
+    assert.equal(await page.locator(':focus').getAttribute('id'),id);
+   }
+   const evidenceLink=page.locator('#evidence-request-link:focus');
+   assert.equal(await evidenceLink.getAttribute('href'),evidence+'#pedido-titulo');
+   assert.equal(await evidenceLink.getAttribute('hreflang'),lang);
+   assert.equal(await evidenceLink.innerText(),l.evidenceLink);
+   await Promise.all([page.waitForURL(evidence+'#pedido-titulo'),page.keyboard.press('Enter')]);
+   await page.waitForFunction(()=>document.activeElement?.id==='pedido-titulo',undefined,{timeout:5000});
+   assert.equal(await page.locator('html').getAttribute('lang'),lang);
+   console.log(lang+' '+width+'px: the evidence request reached its native same-language heading');
    assert.deepEqual(unexpected,[]);
    console.log(lang+' '+width+'px: five fixed outcomes, Space, focus, localized repository label, keyboard focus, Directory and public Network home OK');
    await page.close();

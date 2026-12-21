@@ -2,6 +2,7 @@
   "en": {
     "language": "English",
     "directory": "en",
+    "evidenceLink": "See how to ask for missing evidence in writing",
     "route": "",
     "copy": [
       "Contract Obligation Tracker",
@@ -45,6 +46,7 @@
   "pt-BR": {
     "language": "Português (Brasil)",
     "directory": "pt",
+    "evidenceLink": "Veja como pedir por escrito a evidência que falta",
     "route": "pt-br",
     "copy": [
       "Controle de obrigações contratuais",
@@ -88,6 +90,7 @@
   "es": {
     "language": "Español",
     "directory": "es",
+    "evidenceLink": "Consulta cómo solicitar por escrito la evidencia que falta",
     "route": "es",
     "copy": [
       "Seguimiento de obligaciones contractuales",
@@ -131,6 +134,7 @@
   "fr": {
     "language": "Français",
     "directory": "fr",
+    "evidenceLink": "Voir comment demander par écrit le justificatif manquant",
     "route": "fr",
     "copy": [
       "Suivi des obligations contractuelles",
@@ -174,6 +178,7 @@
   "de": {
     "language": "Deutsch",
     "directory": "de",
+    "evidenceLink": "Nachlesen, wie man fehlende Nachweise schriftlich anfordert",
     "route": "de",
     "copy": [
       "Checkliste für Vertragspflichten",
