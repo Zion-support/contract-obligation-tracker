@@ -5,6 +5,13 @@ const data=require('../scripts/locales.json');
 const base='https://ziontechgroup.com/contract-obligation-tracker/';
 const url=l=>base+(l.route?'index-'+l.route+'.html':'');
 const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
+const networkPages={
+ en:'https://ziontechgroup.com/zion-app-network/',
+ 'pt-BR':'https://ziontechgroup.com/zion-app-network/home-pt.html',
+ es:'https://ziontechgroup.com/zion-app-network/home-es.html',
+ fr:'https://ziontechgroup.com/zion-app-network/home-fr.html',
+ de:'https://ziontechgroup.com/zion-app-network/home-de.html'
+};
 const fixtures=Object.fromEntries(Object.values(data).map(l=>[url(l),read(l.route?'index-'+l.route+'.html':'index.html')]));
 const runtime=read('assets/sample.js');
 async function test() {
@@ -13,12 +20,14 @@ async function test() {
   for(const width of [390,1366])for(const [lang,l] of Object.entries(data)) {
    const page=await browser.newPage({viewport:{width,height:768}});
    const directory='https://ziontechgroup.com/zion-app-network/directory-'+l.directory+'.html';
+   const networkHome=networkPages[lang];
    const unexpected=[];
    await page.route('**/*',r=>{
     const u=r.request().url();
     if(fixtures[u])return r.fulfill({contentType:'text/html; charset=utf-8',body:fixtures[u]});
     if(u===base+'assets/sample.js')return r.fulfill({contentType:'application/javascript',body:runtime});
     if(u===directory)return r.fulfill({contentType:'text/html; charset=utf-8',body:'<!doctype html><html lang="'+lang+'"><h1>Directory fixture</h1>'});
+    if(u===networkHome)return r.fulfill({contentType:'text/html; charset=utf-8',body:'<!doctype html><html lang="'+lang+'"><h1>Network home fixture</h1></html>'});
     unexpected.push(u);
     return r.abort();
    });
@@ -59,8 +68,17 @@ async function test() {
    assert.equal(await page.locator('footer a:focus').getAttribute('href'),repository);
    assert.match(await footer.innerText(),/GitHub/);
    assert.equal(await page.locator('#directory-return').getAttribute('href'),directory);
+   const header=page.locator('header p a');
+   assert.deepEqual(await header.evaluateAll(as=>as.map(a=>a.href)),[
+    'https://zion-support.github.io/apps/',networkHome,'https://github.com/Zion-support/contract-obligation-tracker'
+   ]);
+   assert.equal(await page.locator('header').getByRole('link',{name:l.copy[17],exact:true}).getAttribute('hreflang'),lang);
+   await header.first().press('Tab');
+   assert.equal(await page.locator('a:focus').getAttribute('href'),networkHome);
+   await Promise.all([page.waitForURL(networkHome),page.keyboard.press('Enter')]);
+   assert.equal(await page.locator('html').getAttribute('lang'),lang);
    assert.deepEqual(unexpected,[]);
-   console.log(lang+' '+width+'px: five fixed outcomes, Space, focus, localized repository label, keyboard focus and same-language return OK');
+   console.log(lang+' '+width+'px: five fixed outcomes, Space, focus, localized repository label, keyboard focus, Directory and public Network home OK');
    await page.close();
   }
  }finally{await browser.close();}
