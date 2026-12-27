@@ -26,6 +26,8 @@ function render(lang,l){
   '<main><section class="sample" aria-labelledby="obligation-example">','<h2 id="obligation-example" tabindex="-1">'+esc(example)+'</h2>',
   '<p>'+esc(explain)+'</p>','<button id="review-sample" type="button" hidden data-success="'+esc(ann)+'">'+esc(button)+'</button>','<p id="sample-status" role="status" aria-live="polite"></p>',
   '<table aria-labelledby="obligation-example"><thead><tr><th scope="col">'+esc(obligation)+'</th><th scope="col">'+esc(due)+'</th><th scope="col">'+esc(status)+'</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>','</section>',
+  '<section aria-labelledby="extension-example">','<h2 id="extension-example" tabindex="-1">'+esc(l.extensionTitle)+'</h2>',
+  '<p data-extension-context>'+esc(l.extensionContext)+'</p>','<p data-extension-decision>'+esc(l.extensionDecision)+'</p>','<p data-extension-limit>'+esc(l.extensionLimit)+'</p>','</section>',
   '<p><a id="directory-return" href="'+site+'/zion-app-network/directory-'+l.directory+'.html" hreflang="'+lang+'">'+esc(dir)+'</a></p>',
   '<p><a id="evidence-request-link" href="'+site+'/zion-app-network/field-documentation-readiness'+(l.route?'-'+l.route:'')+'.html#pedido-titulo" hreflang="'+lang+'">'+esc(l.evidenceLink)+'</a></p>',
   '<section><h2>'+esc(related)+'</h2><ul><li><a href="'+legacy+'contract-renewal-radar/" lang="en">Contract Renewal Radar</a></li><li><a href="'+legacy+'contract-clause-reviewer/" lang="en">Contract Clause Reviewer</a></li><li><a href="'+legacy+'proposal-builder-ai/" lang="en">Proposal Builder AI</a></li><li><a href="'+showcase+'">'+esc(all)+'</a></li></ul><p><a id="discovery" href="'+site+'/discovery/" hreflang="pt-BR">'+esc(discovery)+'</a></p></section></main>',
