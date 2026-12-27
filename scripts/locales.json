@@ -41,7 +41,11 @@
       "App Network Hub",
       "Full App Showcase",
       "App Network repository on GitHub"
-    ]
+    ],
+    "extensionTitle": "Fictional example: an extension request is not approval",
+    "extensionContext": "On day 0, the security audit evidence in the sample is already 3 days overdue. The team requests a revised deadline 5 days from now, but no authorized person has accepted it in writing.",
+    "extensionDecision": "Keep the original due date and overdue/escalated status. Record the request date, proposed new date, responsible owner and written acceptance reference separately. A sent request alone does not change the deadline.",
+    "extensionLimit": "If authorized written acceptance arrives, record the approved revised date alongside the original and apply the relevant contract terms. Do not erase the original deadline or missing-evidence history. This is an illustrative administrative handoff, not legal advice or an approval."
   },
   "pt-BR": {
     "language": "Português (Brasil)",
@@ -85,7 +89,11 @@
       "Rede de Apps",
       "Mostruário de apps completo",
       "Repositório da rede de apps no GitHub"
-    ]
+    ],
+    "extensionTitle": "Exemplo fictício: solicitar prorrogação não é obter aprovação",
+    "extensionContext": "No dia 0, a evidência da auditoria de segurança do exemplo já está vencida há 3 dias. A equipe solicita um novo prazo para daqui a 5 dias, mas nenhuma pessoa autorizada o aceitou por escrito.",
+    "extensionDecision": "Mantenha o prazo original e o status de vencido/escalado. Registre separadamente a data da solicitação, a nova data proposta, o responsável e a referência do aceite por escrito. Enviar uma solicitação, por si só, não altera o prazo.",
+    "extensionLimit": "Se chegar um aceite autorizado por escrito, registre o novo prazo aprovado ao lado do original e aplique os termos contratuais pertinentes. Não apague o prazo original nem o histórico da evidência faltante. Este é um exemplo ilustrativo de passagem de responsabilidades administrativas, não uma orientação jurídica nem uma aprovação."
   },
   "es": {
     "language": "Español",
@@ -129,7 +137,11 @@
       "Red de apps",
       "Muestra de apps completa",
       "Repositorio de la red de apps en GitHub"
-    ]
+    ],
+    "extensionTitle": "Ejemplo ficticio: solicitar una prórroga no equivale a obtener aprobación",
+    "extensionContext": "En el día 0, la evidencia de auditoría de seguridad del ejemplo lleva 3 días de retraso. El equipo solicita un nuevo plazo dentro de 5 días, pero ninguna persona autorizada lo ha aceptado por escrito.",
+    "extensionDecision": "Conserve el plazo original y el estado de vencido/escalado. Registre por separado la fecha de solicitud, la nueva fecha propuesta, la persona responsable y la referencia de la aceptación por escrito. Enviar una solicitud por sí solo no cambia el plazo.",
+    "extensionLimit": "Si llega una aceptación autorizada por escrito, registre el nuevo plazo aprobado junto al original y aplique las condiciones contractuales pertinentes. No borre el plazo original ni el historial de la evidencia faltante. Es un ejemplo ilustrativo de traspaso administrativo, no asesoramiento jurídico ni una aprobación."
   },
   "fr": {
     "language": "Français",
@@ -173,7 +185,11 @@
       "Réseau d’applications",
       "Vitrine complète",
       "Dépôt du réseau d’applications sur GitHub"
-    ]
+    ],
+    "extensionTitle": "Exemple fictif : demander un délai supplémentaire ne vaut pas approbation",
+    "extensionContext": "Au jour 0, la pièce justificative de l’audit de sécurité de l’exemple accuse déjà 3 jours de retard. L’équipe demande une nouvelle échéance dans 5 jours, mais aucune personne habilitée ne l’a acceptée par écrit.",
+    "extensionDecision": "Conservez l’échéance initiale et le statut en retard/escaladé. Consignez séparément la date de la demande, la nouvelle date proposée, la personne responsable et la référence de l’accord écrit. L’envoi d’une demande ne modifie pas à lui seul l’échéance.",
+    "extensionLimit": "Si un accord écrit d’une personne habilitée est reçu, consignez la nouvelle échéance approuvée à côté de l’originale et appliquez les dispositions contractuelles pertinentes. N’effacez ni l’échéance initiale ni l’historique de la preuve manquante. Il s’agit d’un exemple illustratif de transfert administratif, et non d’un conseil juridique ou d’une approbation."
   },
   "de": {
     "language": "Deutsch",
@@ -217,6 +233,10 @@
       "App-Netzwerk",
       "Vollständige App-Übersicht",
       "Repository des App-Netzwerks auf GitHub"
-    ]
+    ],
+    "extensionTitle": "Fiktives Beispiel: Ein Antrag auf Fristverlängerung ist keine Genehmigung",
+    "extensionContext": "Am Tag 0 ist der Nachweis zur Sicherheitsprüfung im Beispiel bereits seit 3 Tagen überfällig. Das Team bittet um eine neue Frist in 5 Tagen, doch keine befugte Person hat sie schriftlich akzeptiert.",
+    "extensionDecision": "Behalten Sie die ursprüngliche Frist und den Status überfällig/eskaliert bei. Erfassen Sie das Antragsdatum, den vorgeschlagenen neuen Termin, die verantwortliche Person und die Referenz der schriftlichen Zustimmung getrennt. Ein versandter Antrag allein ändert die Frist nicht.",
+    "extensionLimit": "Wenn eine befugte Person schriftlich zustimmt, erfassen Sie die genehmigte neue Frist neben der ursprünglichen und wenden Sie die einschlägigen Vertragsbedingungen an. Löschen Sie weder die ursprüngliche Frist noch den Verlauf des fehlenden Nachweises. Dies ist ein illustratives Beispiel zur administrativen Übergabe, keine Rechtsberatung und keine Genehmigung."
   }
 }
