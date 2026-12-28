@@ -35,7 +35,7 @@
       ],
       "Languages",
       "Back to the app directory",
-      "Free online Discovery (Portuguese)",
+      "Free online Discovery",
       "Related resources",
       "App Showcase",
       "App Network Hub",
@@ -45,7 +45,9 @@
     "extensionTitle": "Fictional example: an extension request is not approval",
     "extensionContext": "On day 0, the security audit evidence in the sample is already 3 days overdue. The team requests a revised deadline 5 days from now, but no authorized person has accepted it in writing.",
     "extensionDecision": "Keep the original due date and overdue/escalated status. Record the request date, proposed new date, responsible owner and written acceptance reference separately. A sent request alone does not change the deadline.",
-    "extensionLimit": "If authorized written acceptance arrives, record the approved revised date alongside the original and apply the relevant contract terms. Do not erase the original deadline or missing-evidence history. This is an illustrative administrative handoff, not legal advice or an approval."
+    "extensionLimit": "If authorized written acceptance arrives, record the approved revised date alongside the original and apply the relevant contract terms. Do not erase the original deadline or missing-evidence history. This is an illustrative administrative handoff, not legal advice or an approval.",
+    "relativeNote": "Fictional example: the quarterly SLA report is due in 6 days relative to day 0 of this fixed sample, not today’s date. Reviewing the sample does not update deadlines or schedule reminders. In a real handoff, record the actual date, time zone, owner and evidence reviewer separately.",
+    "discoveryNote": "The separate questionnaire does not receive the sample values. Use generic needs, not confidential contract text."
   },
   "pt-BR": {
     "language": "Português (Brasil)",
@@ -93,7 +95,9 @@
     "extensionTitle": "Exemplo fictício: solicitar prorrogação não é obter aprovação",
     "extensionContext": "No dia 0, a evidência da auditoria de segurança do exemplo já está vencida há 3 dias. A equipe solicita um novo prazo para daqui a 5 dias, mas nenhuma pessoa autorizada o aceitou por escrito.",
     "extensionDecision": "Mantenha o prazo original e o status de vencido/escalado. Registre separadamente a data da solicitação, a nova data proposta, o responsável e a referência do aceite por escrito. Enviar uma solicitação, por si só, não altera o prazo.",
-    "extensionLimit": "Se chegar um aceite autorizado por escrito, registre o novo prazo aprovado ao lado do original e aplique os termos contratuais pertinentes. Não apague o prazo original nem o histórico da evidência faltante. Este é um exemplo ilustrativo de passagem de responsabilidades administrativas, não uma orientação jurídica nem uma aprovação."
+    "extensionLimit": "Se chegar um aceite autorizado por escrito, registre o novo prazo aprovado ao lado do original e aplique os termos contratuais pertinentes. Não apague o prazo original nem o histórico da evidência faltante. Este é um exemplo ilustrativo de passagem de responsabilidades administrativas, não uma orientação jurídica nem uma aprovação.",
+    "relativeNote": "Exemplo fictício: o relatório trimestral de SLA vence em 6 dias a partir do dia 0 desta amostra fixa, não da data de hoje. Revisar a amostra não atualiza prazos nem agenda lembretes. Em uma passagem de responsabilidade real, registre separadamente a data efetiva, o fuso, o responsável e quem revisará a evidência.",
+    "discoveryNote": "O questionário separado não recebe os valores da amostra. Use necessidades genéricas, sem texto contratual confidencial."
   },
   "es": {
     "language": "Español",
@@ -131,7 +135,7 @@
       ],
       "Idiomas",
       "Volver al directorio de apps",
-      "Discovery online gratuito (en portugués)",
+      "Discovery online gratuito",
       "Recursos relacionados",
       "Muestra de apps",
       "Red de apps",
@@ -141,7 +145,9 @@
     "extensionTitle": "Ejemplo ficticio: solicitar una prórroga no equivale a obtener aprobación",
     "extensionContext": "En el día 0, la evidencia de auditoría de seguridad del ejemplo lleva 3 días de retraso. El equipo solicita un nuevo plazo dentro de 5 días, pero ninguna persona autorizada lo ha aceptado por escrito.",
     "extensionDecision": "Conserve el plazo original y el estado de vencido/escalado. Registre por separado la fecha de solicitud, la nueva fecha propuesta, la persona responsable y la referencia de la aceptación por escrito. Enviar una solicitud por sí solo no cambia el plazo.",
-    "extensionLimit": "Si llega una aceptación autorizada por escrito, registre el nuevo plazo aprobado junto al original y aplique las condiciones contractuales pertinentes. No borre el plazo original ni el historial de la evidencia faltante. Es un ejemplo ilustrativo de traspaso administrativo, no asesoramiento jurídico ni una aprobación."
+    "extensionLimit": "Si llega una aceptación autorizada por escrito, registre el nuevo plazo aprobado junto al original y aplique las condiciones contractuales pertinentes. No borre el plazo original ni el historial de la evidencia faltante. Es un ejemplo ilustrativo de traspaso administrativo, no asesoramiento jurídico ni una aprobación.",
+    "relativeNote": "Ejemplo ficticio: el informe trimestral de SLA vence en 6 días a partir del día 0 de esta muestra fija, no de la fecha de hoy. Revisar la muestra no actualiza plazos ni programa recordatorios. En un traspaso real, registre por separado la fecha efectiva, la zona horaria, el responsable y quien revisará la evidencia.",
+    "discoveryNote": "El cuestionario independiente no recibe los valores de la muestra. Indique necesidades generales, sin texto contractual confidencial."
   },
   "fr": {
     "language": "Français",
@@ -179,7 +185,7 @@
       ],
       "Langues",
       "Revenir à l’annuaire d’applications",
-      "Discovery gratuit en ligne (en portugais)",
+      "Discovery gratuit en ligne",
       "Ressources associées",
       "Vitrine d’applications",
       "Réseau d’applications",
@@ -189,7 +195,9 @@
     "extensionTitle": "Exemple fictif : demander un délai supplémentaire ne vaut pas approbation",
     "extensionContext": "Au jour 0, la pièce justificative de l’audit de sécurité de l’exemple accuse déjà 3 jours de retard. L’équipe demande une nouvelle échéance dans 5 jours, mais aucune personne habilitée ne l’a acceptée par écrit.",
     "extensionDecision": "Conservez l’échéance initiale et le statut en retard/escaladé. Consignez séparément la date de la demande, la nouvelle date proposée, la personne responsable et la référence de l’accord écrit. L’envoi d’une demande ne modifie pas à lui seul l’échéance.",
-    "extensionLimit": "Si un accord écrit d’une personne habilitée est reçu, consignez la nouvelle échéance approuvée à côté de l’originale et appliquez les dispositions contractuelles pertinentes. N’effacez ni l’échéance initiale ni l’historique de la preuve manquante. Il s’agit d’un exemple illustratif de transfert administratif, et non d’un conseil juridique ou d’une approbation."
+    "extensionLimit": "Si un accord écrit d’une personne habilitée est reçu, consignez la nouvelle échéance approuvée à côté de l’originale et appliquez les dispositions contractuelles pertinentes. N’effacez ni l’échéance initiale ni l’historique de la preuve manquante. Il s’agit d’un exemple illustratif de transfert administratif, et non d’un conseil juridique ou d’une approbation.",
+    "relativeNote": "Exemple fictif : le rapport SLA trimestriel est dû dans 6 jours à compter du jour 0 de cet exemple fixe, et non de la date du jour. Réexaminer l’exemple ne modifie pas les échéances et ne programme pas de rappels. Lors d’une transmission réelle, consignez séparément la date effective, le fuseau horaire, le responsable et la personne chargée de vérifier la preuve.",
+    "discoveryNote": "Le questionnaire distinct ne reçoit pas les valeurs de l’exemple. Indiquez des besoins génériques, sans texte contractuel confidentiel."
   },
   "de": {
     "language": "Deutsch",
@@ -227,7 +235,7 @@
       ],
       "Sprachen",
       "Zurück zum App-Verzeichnis",
-      "Kostenloses Online-Discovery (auf Portugiesisch)",
+      "Kostenloses Online-Discovery",
       "Verwandte Ressourcen",
       "App-Übersicht",
       "App-Netzwerk",
@@ -237,6 +245,8 @@
     "extensionTitle": "Fiktives Beispiel: Ein Antrag auf Fristverlängerung ist keine Genehmigung",
     "extensionContext": "Am Tag 0 ist der Nachweis zur Sicherheitsprüfung im Beispiel bereits seit 3 Tagen überfällig. Das Team bittet um eine neue Frist in 5 Tagen, doch keine befugte Person hat sie schriftlich akzeptiert.",
     "extensionDecision": "Behalten Sie die ursprüngliche Frist und den Status überfällig/eskaliert bei. Erfassen Sie das Antragsdatum, den vorgeschlagenen neuen Termin, die verantwortliche Person und die Referenz der schriftlichen Zustimmung getrennt. Ein versandter Antrag allein ändert die Frist nicht.",
-    "extensionLimit": "Wenn eine befugte Person schriftlich zustimmt, erfassen Sie die genehmigte neue Frist neben der ursprünglichen und wenden Sie die einschlägigen Vertragsbedingungen an. Löschen Sie weder die ursprüngliche Frist noch den Verlauf des fehlenden Nachweises. Dies ist ein illustratives Beispiel zur administrativen Übergabe, keine Rechtsberatung und keine Genehmigung."
+    "extensionLimit": "Wenn eine befugte Person schriftlich zustimmt, erfassen Sie die genehmigte neue Frist neben der ursprünglichen und wenden Sie die einschlägigen Vertragsbedingungen an. Löschen Sie weder die ursprüngliche Frist noch den Verlauf des fehlenden Nachweises. Dies ist ein illustratives Beispiel zur administrativen Übergabe, keine Rechtsberatung und keine Genehmigung.",
+    "relativeNote": "Fiktives Beispiel: Der vierteljährliche SLA-Bericht ist 6 Tage nach Tag 0 dieses festen Beispiels fällig, nicht nach dem heutigen Datum. Die Prüfung des Beispiels aktualisiert keine Fristen und plant keine Erinnerungen. Erfassen Sie bei einer tatsächlichen Übergabe das konkrete Datum, die Zeitzone, die zuständige Person und die prüfende Person für den Nachweis getrennt.",
+    "discoveryNote": "Der separate Fragebogen erhält keine Beispielwerte. Geben Sie allgemeine Anforderungen ohne vertrauliche Vertragstexte an."
   }
 }
